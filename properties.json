@@ -1,218 +1,14 @@
 {
-  "generated_at": "2026-12-08T22:03:29.465214+00:00",
+  "generated_at": "2026-12-10T01:04:04.463243+00:00",
   "counts": {
-    "total": 88,
-    "auctions": 88,
+    "total": 76,
+    "auctions": 76,
     "for_sale": 0
   },
   "disclaimer": "Auction 'price' fields are judgment/upset amounts, not market value. Verify every property before bidding. Sold as-is, buyer beware.",
   "properties": [
     {
       "id": 1,
-      "address": "1000 STINSFORD DRIVE NEWARK DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19713",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580351"
-    },
-    {
-      "id": 2,
-      "address": "430 W. HANNA DRIVE NEWARK DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19702",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580372"
-    },
-    {
-      "id": 3,
-      "address": "1204 NEW STREET WILMINGTON DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19808",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580436"
-    },
-    {
-      "id": 4,
-      "address": "2607 FAIRHOPE ROAD WILMINGTON DE",
-      "neighborhood": "Bellefonte",
-      "zip": "19810",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580439"
-    },
-    {
-      "id": 5,
-      "address": "1016 N. ADAMS STREET WILMINGTON DE",
-      "neighborhood": "Hilltop",
-      "zip": "19801",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580466"
-    },
-    {
-      "id": 6,
-      "address": "*75 ROSE LANE NEW CASTLE DE",
-      "neighborhood": "New Castle (city)",
-      "zip": "19720",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580476"
-    },
-    {
-      "id": 7,
-      "address": "*0 LOVEVILLE ROAD WILMINGTON DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19808",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580481"
-    },
-    {
-      "id": 8,
-      "address": "*2132 N. MARKET STREET WILMINGTON DE",
-      "neighborhood": "Riverside",
-      "zip": "19802",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580493"
-    },
-    {
-      "id": 9,
-      "address": "1233 WEST FOURTH STREET WILMINGTON DE",
-      "neighborhood": "Elsmere",
-      "zip": "19805",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580520"
-    },
-    {
-      "id": 10,
-      "address": "1332 W. 4TH STREET WILMINGTON DE",
-      "neighborhood": "Elsmere",
-      "zip": "19805",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": "2026-12-08",
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580566"
-    },
-    {
-      "id": 11,
-      "address": "2 AVIGNON DRIVE NEWARK DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19702",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": null,
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580527"
-    },
-    {
-      "id": 12,
-      "address": "*0 RUE MADORA BEAR DE",
-      "neighborhood": "Other (New Castle)",
-      "zip": "19701",
-      "county": "New Castle, DE",
-      "price": null,
-      "price_basis": "judgment_or_upset",
-      "source": "Sheriff",
-      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
-      "saleDate": null,
-      "status": "Scheduled",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580487"
-    },
-    {
-      "id": 13,
       "address": "20 TEXIS LANE AKA 1847 ST. AUGUSTINE ROAD, MIDDLETOWN DE 19709 PORT PENN DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19709",
@@ -226,10 +22,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580573"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508830"
     },
     {
-      "id": 14,
+      "id": 2,
       "address": "708 N. JEFFERSON STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -243,10 +39,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580577"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508833"
     },
     {
-      "id": 15,
+      "id": 3,
       "address": "2402 N. JEFFERSON STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -260,10 +56,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580588"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508840"
     },
     {
-      "id": 16,
+      "id": 4,
       "address": "523 JACOBSEN DRIVE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -277,10 +73,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580592"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508844"
     },
     {
-      "id": 17,
+      "id": 5,
       "address": "710 E. 11TH STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -294,10 +90,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580598"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508848"
     },
     {
-      "id": 18,
+      "id": 6,
       "address": "6 ST JOHN DRIVE WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -311,10 +107,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580605"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508851"
     },
     {
-      "id": 19,
+      "id": 7,
       "address": "144 QUIGLEY BLVD NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -328,10 +124,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580618"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508857"
     },
     {
-      "id": 20,
+      "id": 8,
       "address": "904 N. ADAMS STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -345,10 +141,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580623"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508861"
     },
     {
-      "id": 21,
+      "id": 9,
       "address": "*5 BIRKSHIRE ROAD NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -362,10 +158,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580629"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508865"
     },
     {
-      "id": 22,
+      "id": 10,
       "address": "*833 WASHINGTON STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -379,10 +175,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580634"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508869"
     },
     {
-      "id": 23,
+      "id": 11,
       "address": "*381 WELSH TRACT ROAD NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -396,10 +192,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580638"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508872"
     },
     {
-      "id": 24,
+      "id": 12,
       "address": "*42 ROBINSON DRIVE NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -413,10 +209,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580642"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508876"
     },
     {
-      "id": 25,
+      "id": 13,
       "address": "*1716 DIXIE LINE ROAD NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -430,10 +226,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580647"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508880"
     },
     {
-      "id": 26,
+      "id": 14,
       "address": "*36 CAHALAN ROAD NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -447,10 +243,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580650"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508884"
     },
     {
-      "id": 27,
+      "id": 15,
       "address": "*15 ARDEN AVENUE NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -464,10 +260,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580656"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508888"
     },
     {
-      "id": 28,
+      "id": 16,
       "address": "*2120 N. MARKET STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -481,10 +277,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580661"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508892"
     },
     {
-      "id": 29,
+      "id": 17,
       "address": "*99 PEOPLES DRIVE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -498,10 +294,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580666"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508895"
     },
     {
-      "id": 30,
+      "id": 18,
       "address": "104 W. 30TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -515,10 +311,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580669"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508898"
     },
     {
-      "id": 31,
+      "id": 19,
       "address": "8 ALTOONA AVENUE NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -532,10 +328,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580676"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508902"
     },
     {
-      "id": 32,
+      "id": 20,
       "address": "3904 OLD CAPITOL TRAIL WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -549,10 +345,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580682"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508906"
     },
     {
-      "id": 33,
+      "id": 21,
       "address": "37 DARIEN COURT NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -566,10 +362,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580689"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508908"
     },
     {
-      "id": 34,
+      "id": 22,
       "address": "108 WHITBURN PLACE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -583,10 +379,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580696"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508912"
     },
     {
-      "id": 35,
+      "id": 23,
       "address": "1 FERN COURT NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -600,10 +396,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580701"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508915"
     },
     {
-      "id": 36,
+      "id": 24,
       "address": "13 EDJIL DRIVE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19713",
@@ -617,10 +413,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580707"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508919"
     },
     {
-      "id": 37,
+      "id": 25,
       "address": "4928 BLOSSOM LANE WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -634,10 +430,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580714"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508923"
     },
     {
-      "id": 38,
+      "id": 26,
       "address": "4603 BIG ROCK DRIVE WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -651,10 +447,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580721"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508926"
     },
     {
-      "id": 39,
+      "id": 27,
       "address": "904 HERCULES ROAD WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -668,10 +464,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580729"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508929"
     },
     {
-      "id": 40,
+      "id": 28,
       "address": "7 NEW COUNTRY COURT HOCKESSIN DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19707",
@@ -685,10 +481,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580740"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508934"
     },
     {
-      "id": 41,
+      "id": 29,
       "address": "1 ETHAN ALLEN COURT NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19711",
@@ -702,10 +498,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580745"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508938"
     },
     {
-      "id": 42,
+      "id": 30,
       "address": "1206 W. 5TH STREET WILMINGTON DE",
       "neighborhood": "Elsmere",
       "zip": "19805",
@@ -719,10 +515,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580755"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508942"
     },
     {
-      "id": 43,
+      "id": 31,
       "address": "4 BOUNDARY ROAD NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19711",
@@ -736,10 +532,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580761"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508946"
     },
     {
-      "id": 44,
+      "id": 32,
       "address": "24 TYSONS FORD ROAD NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19711",
@@ -753,10 +549,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580766"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508948"
     },
     {
-      "id": 45,
+      "id": 33,
       "address": "255 LINDEN AVENUE WILMINGTON DE",
       "neighborhood": "Elsmere",
       "zip": "19805",
@@ -770,10 +566,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580770"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508951"
     },
     {
-      "id": 46,
+      "id": 34,
       "address": "*6 THORN COURT NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -787,10 +583,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580775"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508955"
     },
     {
-      "id": 47,
+      "id": 35,
       "address": "*18 THORN COURT NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -804,10 +600,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580779"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508959"
     },
     {
-      "id": 48,
+      "id": 36,
       "address": "5205 LE PARC DRIVE UNIT 3 WILMINGTON DE",
       "neighborhood": "Bellefonte",
       "zip": "19809",
@@ -821,10 +617,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580787"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508961"
     },
     {
-      "id": 49,
+      "id": 37,
       "address": "26 CASTLE HILL DRIVE NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -838,10 +634,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580796"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508964"
     },
     {
-      "id": 50,
+      "id": 38,
       "address": "324 W. SUMMIT AVENUE WILMINGTON DE",
       "neighborhood": "Newport",
       "zip": "19804",
@@ -855,10 +651,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580803"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508968"
     },
     {
-      "id": 51,
+      "id": 39,
       "address": "*1 LAKE DRIVE BEAR DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19701",
@@ -872,10 +668,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580810"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508971"
     },
     {
-      "id": 52,
+      "id": 40,
       "address": "118 W. 23RD STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -889,10 +685,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580819"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508974"
     },
     {
-      "id": 53,
+      "id": 41,
       "address": "2209 LAMOTTE STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -906,10 +702,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580824"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508975"
     },
     {
-      "id": 54,
+      "id": 42,
       "address": "2232 N. PINE STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -923,10 +719,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580836"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508978"
     },
     {
-      "id": 55,
+      "id": 43,
       "address": "113 W. 25TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -940,10 +736,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580841"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508981"
     },
     {
-      "id": 56,
+      "id": 44,
       "address": "208 N. BROOM STREET WILMINGTON DE",
       "neighborhood": "Elsmere",
       "zip": "19805",
@@ -957,10 +753,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580855"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508985"
     },
     {
-      "id": 57,
+      "id": 45,
       "address": "127 WEST 36TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -974,10 +770,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580865"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508988"
     },
     {
-      "id": 58,
+      "id": 46,
       "address": "214 WORDSWORTH DRIVE WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -991,10 +787,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580872"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508992"
     },
     {
-      "id": 59,
+      "id": 47,
       "address": "99 BARTLEY DRIVE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -1008,10 +804,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580880"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508995"
     },
     {
-      "id": 60,
+      "id": 48,
       "address": "623 W. 3RD STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -1025,10 +821,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580889"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508997"
     },
     {
-      "id": 61,
+      "id": 49,
       "address": "506 W. 40TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1042,10 +838,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580897"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288508999"
     },
     {
-      "id": 62,
+      "id": 50,
       "address": "136 MCCORMICK BOULEVARD NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -1059,10 +855,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580905"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509001"
     },
     {
-      "id": 63,
+      "id": 51,
       "address": "868 LISSICASEY LOOP MIDDLETOWN DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19709",
@@ -1076,10 +872,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580909"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509003"
     },
     {
-      "id": 64,
+      "id": 52,
       "address": "2531 WASHINGTON STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1093,10 +889,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580917"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509005"
     },
     {
-      "id": 65,
+      "id": 53,
       "address": "306 E. 23RD STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1110,10 +906,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580921"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509008"
     },
     {
-      "id": 66,
+      "id": 54,
       "address": "21 E. 24TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1127,10 +923,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580929"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509010"
     },
     {
-      "id": 67,
+      "id": 55,
       "address": "1812 W. 2ND STREET WILMINGTON DE",
       "neighborhood": "Elsmere",
       "zip": "19805",
@@ -1144,10 +940,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580934"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509013"
     },
     {
-      "id": 68,
+      "id": 56,
       "address": "59 OAKMONT DRIVE NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -1161,10 +957,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580944"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509015"
     },
     {
-      "id": 69,
+      "id": 57,
       "address": "149 TYWYN DRIVE MIDDLETOWN DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19709",
@@ -1178,10 +974,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580951"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509017"
     },
     {
-      "id": 70,
+      "id": 58,
       "address": "7 S. PHEASANTS RIDGE WILMINGTON DE",
       "neighborhood": "Trolley Square",
       "zip": "19807",
@@ -1195,10 +991,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580963"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509019"
     },
     {
-      "id": 71,
+      "id": 59,
       "address": "18 ATKINS AVENUE WILMINGTON DE",
       "neighborhood": "Elsmere",
       "zip": "19805",
@@ -1212,10 +1008,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580968"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509020"
     },
     {
-      "id": 72,
+      "id": 60,
       "address": "313 ATWOOD ROAD WILMINGTON DE",
       "neighborhood": "Newport",
       "zip": "19804",
@@ -1229,10 +1025,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580973"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509022"
     },
     {
-      "id": 73,
+      "id": 61,
       "address": "142 WEST INDEPENDENCE BOULEVARD NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -1246,10 +1042,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580982"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509024"
     },
     {
-      "id": 74,
+      "id": 62,
       "address": "128 WILLIAMETTE DRIVE BEAR DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19701",
@@ -1263,10 +1059,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286580997"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509029"
     },
     {
-      "id": 75,
+      "id": 63,
       "address": "402 PHILADELPHIA PIKE WILMINGTON DE",
       "neighborhood": "Bellefonte",
       "zip": "19809",
@@ -1280,10 +1076,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581004"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509032"
     },
     {
-      "id": 76,
+      "id": 64,
       "address": "27 BRADLEY DRIVE NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -1297,10 +1093,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581012"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509033"
     },
     {
-      "id": 77,
+      "id": 65,
       "address": "2700 CARTER STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1314,10 +1110,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581015"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509036"
     },
     {
-      "id": 78,
+      "id": 66,
       "address": "105 FRONT STREET ODESSA DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19730",
@@ -1331,10 +1127,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581020"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509038"
     },
     {
-      "id": 79,
+      "id": 67,
       "address": "217 W. MAIN STREET MIDDLETOWN DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19709",
@@ -1348,10 +1144,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581023"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509040"
     },
     {
-      "id": 80,
+      "id": 68,
       "address": "4 DARLINGTON ROAD NEW CASTLE DE",
       "neighborhood": "New Castle (city)",
       "zip": "19720",
@@ -1365,10 +1161,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581030"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509042"
     },
     {
-      "id": 81,
+      "id": 69,
       "address": "1029 A STREET WILMINGTON DE",
       "neighborhood": "Hilltop",
       "zip": "19801",
@@ -1382,10 +1178,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581034"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509044"
     },
     {
-      "id": 83,
+      "id": 71,
       "address": "513 W. 34TH STREET WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1399,10 +1195,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581045"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509049"
     },
     {
-      "id": 84,
+      "id": 72,
       "address": "16 EGRET COURT NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -1416,10 +1212,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286581050"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288509050"
     },
     {
-      "id": 85,
+      "id": 73,
       "address": "2312 N. MONROE STREET APT 2 WILMINGTON DE",
       "neighborhood": "Riverside",
       "zip": "19802",
@@ -1433,10 +1229,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286579622"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288507421"
     },
     {
-      "id": 86,
+      "id": 74,
       "address": "139 BUNTING DRIVE WILMINGTON DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19808",
@@ -1450,10 +1246,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286579683"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288507456"
     },
     {
-      "id": 87,
+      "id": 75,
       "address": "3 HARVEST TRAIL NEWARK DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19702",
@@ -1467,10 +1263,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286579701"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288507470"
     },
     {
-      "id": 88,
+      "id": 76,
       "address": "225 OLIVINE CIRCLE TOWNSEND DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19734",
@@ -1484,10 +1280,10 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286579647"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288507441"
     },
     {
-      "id": 89,
+      "id": 77,
       "address": "227 OLIVINE CIRCLE TOWNSEND DE",
       "neighborhood": "Other (New Castle)",
       "zip": "19734",
@@ -1501,7 +1297,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286579636"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288507427"
     }
   ]
 }
