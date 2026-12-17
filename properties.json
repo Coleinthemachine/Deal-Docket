@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T20:03:05.515864+00:00",
+  "generated_at": "2026-12-17T16:50:56.903905+00:00",
   "counts": {
-    "total": 93,
-    "auctions": 93,
+    "total": 95,
+    "auctions": 95,
     "for_sale": 0
   },
   "disclaimer": "Auction 'price' fields are judgment/upset amounts, not market value. Verify every property before bidding. Sold as-is, buyer beware.",
@@ -22,7 +22,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963248"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490362"
     },
     {
       "id": 2,
@@ -39,7 +39,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299962961"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490241"
     },
     {
       "id": 3,
@@ -56,7 +56,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299962973"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490244"
     },
     {
       "id": 4,
@@ -73,7 +73,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299962990"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490252"
     },
     {
       "id": 5,
@@ -90,7 +90,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299962997"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490256"
     },
     {
       "id": 6,
@@ -107,7 +107,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963007"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490259"
     },
     {
       "id": 7,
@@ -124,7 +124,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963017"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490262"
     },
     {
       "id": 8,
@@ -141,7 +141,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963040"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490270"
     },
     {
       "id": 9,
@@ -158,7 +158,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963047"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490273"
     },
     {
       "id": 10,
@@ -175,7 +175,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963055"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490277"
     },
     {
       "id": 11,
@@ -192,7 +192,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963065"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490280"
     },
     {
       "id": 12,
@@ -209,7 +209,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963074"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490283"
     },
     {
       "id": 13,
@@ -226,7 +226,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963081"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490287"
     },
     {
       "id": 14,
@@ -243,7 +243,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963089"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490289"
     },
     {
       "id": 15,
@@ -260,7 +260,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963095"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490292"
     },
     {
       "id": 16,
@@ -277,7 +277,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963103"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490294"
     },
     {
       "id": 17,
@@ -294,7 +294,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963111"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490297"
     },
     {
       "id": 18,
@@ -311,7 +311,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963117"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490301"
     },
     {
       "id": 19,
@@ -328,7 +328,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963123"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490304"
     },
     {
       "id": 20,
@@ -345,7 +345,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963129"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490308"
     },
     {
       "id": 21,
@@ -362,7 +362,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963138"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490310"
     },
     {
       "id": 22,
@@ -379,7 +379,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963142"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490314"
     },
     {
       "id": 23,
@@ -396,7 +396,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963148"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490318"
     },
     {
       "id": 24,
@@ -413,7 +413,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963155"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490321"
     },
     {
       "id": 25,
@@ -430,7 +430,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963161"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490325"
     },
     {
       "id": 26,
@@ -447,7 +447,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963169"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490327"
     },
     {
       "id": 27,
@@ -464,7 +464,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963175"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490330"
     },
     {
       "id": 28,
@@ -481,7 +481,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963191"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490335"
     },
     {
       "id": 29,
@@ -498,7 +498,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963197"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490337"
     },
     {
       "id": 30,
@@ -515,7 +515,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963206"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490342"
     },
     {
       "id": 31,
@@ -532,7 +532,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963213"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490346"
     },
     {
       "id": 32,
@@ -549,7 +549,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963221"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490350"
     },
     {
       "id": 33,
@@ -566,7 +566,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963238"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490357"
     },
     {
       "id": 34,
@@ -583,7 +583,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963256"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490365"
     },
     {
       "id": 35,
@@ -600,7 +600,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963266"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490369"
     },
     {
       "id": 36,
@@ -617,7 +617,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963287"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490376"
     },
     {
       "id": 37,
@@ -634,7 +634,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963299"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490378"
     },
     {
       "id": 38,
@@ -651,7 +651,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963306"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490382"
     },
     {
       "id": 39,
@@ -668,7 +668,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963315"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490384"
     },
     {
       "id": 40,
@@ -685,7 +685,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963327"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490388"
     },
     {
       "id": 41,
@@ -702,7 +702,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963345"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490392"
     },
     {
       "id": 42,
@@ -719,7 +719,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963352"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490398"
     },
     {
       "id": 43,
@@ -736,7 +736,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963362"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490400"
     },
     {
       "id": 44,
@@ -753,7 +753,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963370"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490404"
     },
     {
       "id": 45,
@@ -770,7 +770,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963378"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490406"
     },
     {
       "id": 46,
@@ -787,7 +787,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963386"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490407"
     },
     {
       "id": 47,
@@ -804,7 +804,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963393"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490413"
     },
     {
       "id": 48,
@@ -821,7 +821,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963400"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490415"
     },
     {
       "id": 49,
@@ -838,7 +838,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963409"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490418"
     },
     {
       "id": 50,
@@ -855,7 +855,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963416"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490421"
     },
     {
       "id": 51,
@@ -872,7 +872,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963426"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490424"
     },
     {
       "id": 52,
@@ -889,7 +889,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963431"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490429"
     },
     {
       "id": 53,
@@ -906,7 +906,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963446"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490436"
     },
     {
       "id": 54,
@@ -923,7 +923,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963453"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490438"
     },
     {
       "id": 55,
@@ -940,7 +940,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963477"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490454"
     },
     {
       "id": 56,
@@ -957,7 +957,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963491"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490460"
     },
     {
       "id": 57,
@@ -974,7 +974,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963500"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490464"
     },
     {
       "id": 58,
@@ -991,7 +991,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963507"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490469"
     },
     {
       "id": 59,
@@ -1008,7 +1008,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963513"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490473"
     },
     {
       "id": 60,
@@ -1025,7 +1025,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963521"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490476"
     },
     {
       "id": 61,
@@ -1042,7 +1042,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963527"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490478"
     },
     {
       "id": 62,
@@ -1059,7 +1059,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963533"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490482"
     },
     {
       "id": 63,
@@ -1076,7 +1076,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963540"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490485"
     },
     {
       "id": 65,
@@ -1093,7 +1093,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963554"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490492"
     },
     {
       "id": 66,
@@ -1110,7 +1110,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963563"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490494"
     },
     {
       "id": 67,
@@ -1127,7 +1127,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299961661"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301489539"
     },
     {
       "id": 68,
@@ -1144,7 +1144,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299961669"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301489559"
     },
     {
       "id": 69,
@@ -1161,7 +1161,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299961672"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301489567"
     },
     {
       "id": 70,
@@ -1178,7 +1178,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299961663"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301489543"
     },
     {
       "id": 71,
@@ -1195,7 +1195,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299961662"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301489541"
     },
     {
       "id": 72,
@@ -1212,7 +1212,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963229"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490354"
     },
     {
       "id": 73,
@@ -1229,7 +1229,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963578"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490500"
     },
     {
       "id": 74,
@@ -1246,7 +1246,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963586"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490505"
     },
     {
       "id": 75,
@@ -1263,7 +1263,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963594"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490509"
     },
     {
       "id": 76,
@@ -1280,7 +1280,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963601"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490512"
     },
     {
       "id": 77,
@@ -1297,7 +1297,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963614"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490523"
     },
     {
       "id": 78,
@@ -1314,7 +1314,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963618"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490525"
     },
     {
       "id": 79,
@@ -1331,7 +1331,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963624"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490534"
     },
     {
       "id": 80,
@@ -1348,7 +1348,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963626"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490537"
     },
     {
       "id": 81,
@@ -1365,7 +1365,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963630"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490542"
     },
     {
       "id": 82,
@@ -1382,7 +1382,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963637"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490545"
     },
     {
       "id": 83,
@@ -1399,7 +1399,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963640"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490549"
     },
     {
       "id": 84,
@@ -1416,7 +1416,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963644"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490550"
     },
     {
       "id": 85,
@@ -1433,7 +1433,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963651"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490556"
     },
     {
       "id": 86,
@@ -1450,7 +1450,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963656"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490560"
     },
     {
       "id": 87,
@@ -1467,7 +1467,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963661"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490564"
     },
     {
       "id": 88,
@@ -1484,7 +1484,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963666"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490567"
     },
     {
       "id": 89,
@@ -1501,7 +1501,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963672"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490569"
     },
     {
       "id": 90,
@@ -1518,7 +1518,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963678"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490573"
     },
     {
       "id": 91,
@@ -1535,7 +1535,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963682"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490577"
     },
     {
       "id": 92,
@@ -1552,7 +1552,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963686"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490582"
     },
     {
       "id": 93,
@@ -1569,7 +1569,7 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963689"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490585"
     },
     {
       "id": 94,
@@ -1586,7 +1586,41 @@
       "beds": null,
       "baths": null,
       "sqft": null,
-      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2299963695"
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490589"
+    },
+    {
+      "id": 95,
+      "address": "*1814 LINCOLN AVENUE WILMINGTON DE",
+      "neighborhood": "Other (New Castle)",
+      "zip": "19808",
+      "county": "New Castle, DE",
+      "price": null,
+      "price_basis": "judgment_or_upset",
+      "source": "Sheriff",
+      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
+      "saleDate": null,
+      "status": "Scheduled",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490593"
+    },
+    {
+      "id": 96,
+      "address": "1007 CHESTNUT STREET WILMINGTON DE",
+      "neighborhood": "Elsmere",
+      "zip": "19805",
+      "county": "New Castle, DE",
+      "price": null,
+      "price_basis": "judgment_or_upset",
+      "source": "Sheriff",
+      "source_detail": "New Castle County Sheriff Sale (via SalesWeb)",
+      "saleDate": null,
+      "status": "Scheduled",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2301490598"
     }
   ]
 }
